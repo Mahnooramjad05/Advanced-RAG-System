@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-openai
+langchain-groq
+faiss-cpu
+rank_bm25
+sentence-transformers
+streamlit
+python-dotenv
+pandas
+pydantic
+tiktoken
+pymongo
+plotly
+flask-cors
